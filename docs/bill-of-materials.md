@@ -1,6 +1,6 @@
 # Remote MIDI CC control box: bill of materials
 
-2026-12-13 · Timo Ruohomäki · living version: [Claude doc](https://claude.ai/artifact/DEkCNKLizzxmXdicUcWqHL)
+2026-12-13 · Timo Ruohomäki 
 
 ## Overview
 
